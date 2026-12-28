@@ -6,6 +6,7 @@
 
 > [!TIP]
 > 安装助手已经把 RTX 标为「已就绪」？直接继续测试。想用这张卡、但助手提示缺少 cuBLAS 12 时，再下载这个包。使用 ZiZAI 不需要安装整套 CUDA 开发工具。
+> 你也可从 [NVIDIA 官网](https://developer.download.nvidia.com/compute/cuda/redist/libcublas/windows-x86_64/libcublas-windows-x86_64-12.8.4.1-archive.zip) 下载压缩包，提取其中的 `cublas64_12.dll` 和 `cublasLt64_12.dll`，重新打包并命名为 `nv_cublas.zip`。**直接下载**：也可直接下载此处提供的 `nv_cublas.zip`。
 
 ## 这份依赖做什么
 
