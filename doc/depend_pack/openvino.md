@@ -6,6 +6,7 @@
 
 > [!TIP]
 > **Intel GPU 和 NPU 共用这一份 ZIP。** 只有核显也可以试，不要求同时配备 NPU、独立显卡或独立显存。安装助手已显示「已就绪」时，可以直接跑测试。
+> 你也可前往 [GitHub Releases](https://github.com/openvinotoolkit/openvino/releases) 下载对应包，提取其中的所有 DLL 文件并打包命名为 `openvino.zip`，或直接下载此处提供的 `openvino.zip`。
 
 ## 这份依赖做什么
 
