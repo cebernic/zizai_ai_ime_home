@@ -41,6 +41,14 @@ DirectML 让模型通过 Direct3D 12 在 Radeon 上计算。ZiZAI 按设备标�
 └── directml.zip
 ```
 
+### 实机示例 · 环境依赖检测
+
+图中的 **AMD Radeon 核显已就绪**，可以点击「下一步」测试 DirectML。上方 RTX 3060 Laptop 缺少 cuBLAS，只影响这张独显的测试。
+
+<p align="center">
+  <a href="../images/amd_device.png"><img src="../images/amd_device.png" width="680" alt="ZiZAISetup 环境依赖检测，AMD Radeon 核显的 DirectML 已就绪，RTX 3060 Laptop 显示待处理"></a>
+</p>
+
 ## 「待实测」和「待处理」有什么区别
 
 | 提示 | 下一步 |

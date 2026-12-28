@@ -39,6 +39,14 @@ OpenVINO 是由 Intel 开发的开源 AI 推理与模型优化工具套件，支
 └── openvino.zip
 ```
 
+### 实机示例 · 推理测试结果
+
+在「结果与安装」页查看标有 **OpenVINO** 的两行。图中的 Intel 核显和 Intel AI Boost NPU 均通过测试，评级均为 A 级。
+
+<p align="center">
+  <a href="../images/intel_device.png"><img src="../images/intel_device.png" width="680" alt="ZiZAISetup 推理测试结果，Intel 核显和 NPU 在 12 个候选下的 P95 延迟分别为 15.63 ms 和 13.01 ms"></a>
+</p>
+
 ## 如果只看到一台设备
 
 | 现象 | 建议 |
