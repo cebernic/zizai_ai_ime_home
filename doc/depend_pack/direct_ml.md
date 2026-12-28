@@ -19,9 +19,11 @@ DirectML 让模型通过 Direct3D 12 在 Radeon 上计算。ZiZAI 按设备标�
 
 | Radeon 硬件 | 代表型号 | 验证情况 |
 | --- | --- | --- |
-| Vega 核显 | Ryzen 7 5800H 自带的 AMD Radeon Graphics | **已在笔记本实测** |
-| RDNA 2 / 3 系列核显 | Radeon 680M、780M | 可检测，按实际模型测试确认 |
-| RDNA 2 / 3 / 4 独显 | Radeon RX 6000、7000、9000 系列中的对应架构型号 | 可检测，按实际模型测试确认 |
+| Vega 核显 | **已验证** |
+| Vega 核显 | **已验证** |
+| Ryzen AI NPU | XDNA 和 XDNA 2 将视情况更新 Vitis 推理端来获得支持 |
+| RDNA 2 / 3 / 3.5 系列核显 | Radeon 680M、780M | 可检测，按实际模型测试确认 |
+| RDNA 2 / 3 / 4 独显 | Radeon RX 6000、7000、9000 系列中的对应架构型号 | **已验证** |
 | 其他 AMD 核显或独显 | 具备 D3D12 驱动的其他 Radeon | 可由安装助手枚举，具体型号需实测 |
 
 可参阅 [AMD RDNA 架构说明](https://www.amd.com/en/technologies/rdna.html)。仅有 AMD 处理器不代表机器上有可用的 Radeon。当前正式版的 DirectML 通道只枚举 AMD 硬件显卡，不使用软件模拟设备或 Ryzen AI NPU。

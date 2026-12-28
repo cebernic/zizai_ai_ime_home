@@ -22,7 +22,7 @@ OpenVINO 把中文模型交给选定的 Intel 设备执行。比如在一台同�
 | Intel NPU | 配有 Intel AI Boost 的 Core Ultra 机型 | Windows 11 x64 **22H2 或更高版本**，另需 NPU 驱动 |
 | 较早的 Intel HD / Iris 系列 | 视型号与驱动版本而定 | 先检测，再跑 20M 测试，不能只凭系列名判断 |
 
-**开发机验证**　Core Ultra 9 285K 平台的 Intel Graphics 和 Intel AI Boost 可分别选择。其他系列是可尝试的硬件范围，未逐型号实测。可查阅 [OpenVINO 2026 系统要求](https://docs.openvino.ai/2026/about-openvino/release-notes-openvino/system-requirements.html)。
+**已验证设备**　Core Ultra 9 285K 平台的 Intel Graphics 和 Intel AI Boost 实测通过，核显和NPU均可进行推理。可查阅 [OpenVINO 2026 系统要求](https://docs.openvino.ai/2026/about-openvino/release-notes-openvino/system-requirements.html)。
 
 [检测 Intel 显卡驱动](https://www.intel.cn/content/www/cn/zh/support/detect.html)　 ·　[下载 Intel NPU 驱动](https://www.intel.cn/content/www/cn/zh/download/794734/intel-npu-driver-windows.html)
 
