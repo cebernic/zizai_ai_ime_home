@@ -2,7 +2,7 @@
 
 # 自在极意 AI 拼音 · ZiZAI AI Pinyin
 
-**一行按语境推荐，一行按拼音选词。** 在 Windows 上用你熟悉的拼音打字，让电脑里的显卡或 NPU 帮你挑词。模型在本机运行，日常输入无需联网调用 AI 服务。
+**真AI输入法** 在 Windows 上用你熟悉的拼音打字，让电脑里的显卡或 NPU 帮你挑词组字，随意发挥的超长拼音连打。模型在本机运行，日常输入无需联网调用 AI 服务，保障信息安全。
 
 [**获取安装包**](https://github.com/cebernic/zizai_ai_ime_home/releases)　·　[安装与更新](#install)　·　[按设备选依赖](#hardware)　·　[实机截图](#screenshots)　·　[架构原理](#architecture)　·　[模型下载](#models)
 
