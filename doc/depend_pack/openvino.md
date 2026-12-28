@@ -20,7 +20,7 @@ OpenVINO 是由 Intel 开发的开源 AI 推理与模型优化工具套件，支
 | Intel 核显 | Intel Graphics、UHD、Iris Xe、Arc 核显 | Windows 10 / 11 x64，安装对应的 Intel 图形驱动 |
 | Intel 独显 | Arc A 系列、B 系列 | 图形驱动和当前 OpenVINO GPU 插件均支持对应型号 |
 | Intel NPU | 配有 Intel AI Boost 的 Core Ultra 机型 | Windows 11 x64 **22H2 或更高版本**，另需 NPU 驱动 |
-| 较早的 Intel HD / Iris 系列 | 需自行验证 |
+| 较早的 Intel HD / Iris 系列 | HD Graphics 4/5/6 Series | 用户自行验证 |
 
 **已验证设备**　Core Ultra 9 285K 平台的 Intel Graphics 和 Intel AI Boost 实测通过，核显和NPU均可进行推理。可查阅 [OpenVINO 2026 系统要求](https://docs.openvino.ai/2026/about-openvino/release-notes-openvino/system-requirements.html)。
 
