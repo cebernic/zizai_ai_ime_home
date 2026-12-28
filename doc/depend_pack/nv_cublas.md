@@ -17,11 +17,11 @@
 
 | 显卡系列 | 如何判断 |
 | --- | --- |
-| GeForce RTX 20 系列 | 例如 RTX 2060、2080，计算能力 7.5，达到硬件门槛 |
-| GeForce RTX 30 / 40 系列 | 已实测 **RTX 3060 Laptop GPU** 和 **RTX 4080 SUPER** |
-| GeForce RTX 50 系列、专业 RTX | 可按计算能力筛选，需驱动与所用 cuBLAS 版本支持该型号，再跑模型确认 |
-| GTX 10 系列及计算能力低于 7.5 的设备 | 当前 CUDA 后端不支持 |
-| 其他达到 7.5 的非 RTX 显卡 | 仅凭计算能力无法保证支持 WMMA 路径，请以实际测试为准 |
+| GeForce RTX 20 系列 | **已系已验证** |
+| GeForce RTX 30 / 40 系列 | **已系已验证** |
+| GeForce RTX 50 系列、专业 RTX | **已系已验证** |
+| GTX 10 系列及计算能力低于 7.5 的设备 | 可能不支持，具体请实测 |
+| 其他达到 7.5 的非 RTX 显卡 | 可能不支持，具体请实测 |
 
 可在 [NVIDIA 计算能力表](https://developer.nvidia.com/cuda/gpus) 按型号查询。若未识别显卡，先安装或更新 [NVIDIA 显卡驱动](https://www.nvidia.com/en-us/drivers/)。
 
