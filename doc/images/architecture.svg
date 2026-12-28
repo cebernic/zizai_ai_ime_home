@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="796" viewBox="0 0 1120 796" role="img" aria-labelledby="title desc">
+  <title id="title">ZiZAI 本地输入与候选推理流程</title>
+  <desc id="desc">拼音生成 PY 候选，直接保留给用户选择。结合光标附近的文字与纠错候选，共享核心在选定的一台设备上运行模型，将重排结果送回 AI 行。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#537cdd"/></marker>
+    <marker id="py" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#76859c"/></marker>
+    <style>
+      text{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#132958}
+      .title{font-weight:700;font-size:25px}.sub{font-size:20px;fill:#475f84}
+      .link{fill:none;stroke:#537cdd;stroke-width:2.5;marker-end:url(#arrow)}
+      .panel{fill:#fff;stroke:#c6d5ed;stroke-width:1.5}
+      .white{fill:white}.center{text-anchor:middle}
+    </style>
+  </defs>
+  <rect width="1120" height="796" rx="24" fill="#f1f5fc"/>
+  <text x="42" y="56" font-size="31" font-weight="700">一次输入，两行候选</text>
+  <text x="1078" y="54" text-anchor="end" class="sub">Windows TSF　 /　 全程本机计算</text>
+  <g class="center">
+    <rect class="panel" x="42" y="91" width="324" height="111" rx="16"/>
+    <text x="204" y="136" class="title">键盘输入</text>
+    <text x="204" y="174" class="sub">全拼 · 简拼 · 混拼</text>
+    <rect class="panel" x="404" y="91" width="674" height="111" rx="16"/>
+    <text x="741" y="136" class="title">光标附近的文字</text>
+    <text x="741" y="174" class="sub">TSF / 控件　→　UI 自动化　→　Win32　→　按需 OCR</text>
+    <path class="link" d="M204 202V240"/><path class="link" d="M741 202V240"/>
+    <rect class="panel" x="42" y="241" width="324" height="123" rx="16"/>
+    <text class="title" x="204" y="290">拼音候选</text>
+    <text class="sub" x="204" y="328">基础词库 · 可选个人词组</text>
+    <path class="link" d="M366 302H404"/>
+    <rect x="405" y="241" width="673" height="123" rx="16" fill="#214fc3"/>
+    <text x="741" y="290" class="title white">ZiZAI 共享核心</text>
+    <text x="741" y="328" class="white" font-size="20">补充纠错候选 · 组织上下文 · 选择模型与设备</text>
+    <path class="link" d="M741 364V400"/>
+    <rect x="405" y="402" width="673" height="226" rx="18" class="panel"/>
+    <text x="741" y="443" font-size="23" font-weight="700">VML_PY v2　·　每次选用一台设备</text>
+    <g transform="translate(424 464)">
+      <rect width="205" height="104" rx="12" fill="#dff6e8"/>
+      <text x="102" y="43" font-size="23" font-weight="700" style="fill:#14614c">CUDA</text>
+      <text x="102" y="78" font-size="19" style="fill:#14614c">NVIDIA RTX</text>
+    </g>
+    <g transform="translate(639 464)">
+      <rect width="205" height="104" rx="12" fill="#e4eeff"/>
+      <text x="102" y="43" font-size="23" font-weight="700" style="fill:#1f51b6">OpenVINO</text>
+      <text x="102" y="78" font-size="19" style="fill:#1f51b6">Intel GPU / NPU</text>
+    </g>
+    <g transform="translate(854 464)">
+      <rect width="205" height="104" rx="12" fill="#fff0e6"/>
+      <text x="102" y="43" font-size="23" font-weight="700" style="fill:#98462a">DirectML</text>
+      <text x="102" y="78" font-size="19" style="fill:#98462a">AMD Radeon</text>
+    </g>
+    <text x="741" y="605" class="sub">共享上文 KV 缓存 · 比较候选接入原句后的得分</text>
+    <path d="M204 364V672" fill="none" stroke="#76859c" stroke-width="2.5" marker-end="url(#py)"/>
+    <rect x="74" y="488" width="260" height="59" rx="12" fill="#f1f5fc"/>
+    <text x="204" y="525" class="sub">保留基础选词顺序</text>
+    <path class="link" d="M741 628V672"/>
+    <rect x="42" y="674" width="324" height="86" rx="15" fill="#526783"/>
+    <text x="204" y="725" class="title white">PY　拼音候选</text>
+    <rect x="405" y="674" width="673" height="86" rx="15" fill="#214fc3"/>
+    <text x="741" y="725" class="title white">AI　结合拼写与语境重新排序</text>
+  </g>
+</svg>
