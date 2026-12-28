@@ -9,7 +9,7 @@
 
 ## 这份依赖做什么
 
-OpenVINO 把中文模型交给选定的 Intel 设备执行。比如在一台同时有核显和 NPU 的电脑上，可以分别测试两者，日常输入时选择其中一台。核显能使用共享系统内存，实际可用容量还受驱动和其他程序占用影响。
+OpenVINO 是由 Intel 开发的开源 AI 推理与模型优化工具套件，支持利用 Intel CPU、集成显卡（iGPU）、独立显卡（dGPU）及神经网络处理器（NPU）执行模型推理和张量运算。
 
 ## 我的设备能用吗
 
@@ -20,7 +20,7 @@ OpenVINO 把中文模型交给选定的 Intel 设备执行。比如在一台同�
 | Intel 核显 | Intel Graphics、UHD、Iris Xe、Arc 核显 | Windows 10 / 11 x64，安装对应的 Intel 图形驱动 |
 | Intel 独显 | Arc A 系列、B 系列 | 图形驱动和当前 OpenVINO GPU 插件均支持对应型号 |
 | Intel NPU | 配有 Intel AI Boost 的 Core Ultra 机型 | Windows 11 x64 **22H2 或更高版本**，另需 NPU 驱动 |
-| 较早的 Intel HD / Iris 系列 | 视型号与驱动版本而定 | 先检测，再跑 20M 测试，不能只凭系列名判断 |
+| 较早的 Intel HD / Iris 系列 | 需自行验证 |
 
 **已验证设备**　Core Ultra 9 285K 平台的 Intel Graphics 和 Intel AI Boost 实测通过，核显和NPU均可进行推理。可查阅 [OpenVINO 2026 系统要求](https://docs.openvino.ai/2026/about-openvino/release-notes-openvino/system-requirements.html)。
 
@@ -28,7 +28,7 @@ OpenVINO 把中文模型交给选定的 Intel 设备执行。比如在一台同�
 
 ## 下载后怎么用
 
-1. 点击页首直链，或在发布页的 **Assets** 中选 `openvino.zip`。保持原名，不要解压，也不用安装 Python。
+1. 点击页首直链，或在发布页的 **Assets** 中选 `openvino.zip`。保持原名，不要解压。
 2. 把 ZIP 放在 `ZiZAISetup.exe` 旁边。打开安装助手，进入「环境依赖」，点击「重新检测」。
 3. 分别查看 Intel 显卡和 NPU 的状态。只要有一个设备就绪，即可点「下一步」→「确认并开始测试」。
 4. 安装后点击候选条左侧 **Z** →「推理配置」。选择 **Intel AI Boost** 或 **Intel Graphics** 等实际设备，也可交给「自动选择」。
