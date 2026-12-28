@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="350" viewBox="0 0 1120 350" role="img" aria-labelledby="title description">
+  <title id="title">自在极意 AI 拼音</title>
+  <desc id="description">上文为「我们到达这颗星球，靠的」。连续输入 shiwomenkongjiantiaoyueyinq 后，AI 首选「是我们空间跳跃引擎」，PY 首选「使我们空间跳跃引起」。</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".35">
+      <stop stop-color="#0b1735"/><stop offset="1" stop-color="#163385"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#2467ff" stop-opacity=".6"/><stop offset="1" stop-color="#2467ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="blue" x2=".8" y2="1"><stop stop-color="#5f8fff"/><stop offset="1" stop-color="#1c46da"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#8ebaff" opacity=".19"/></pattern>
+    <clipPath id="frame"><rect width="1120" height="350" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)" font-family="Segoe UI,Microsoft YaHei UI,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif">
+    <rect width="1120" height="350" fill="url(#sky)"/>
+    <ellipse cx="900" cy="348" rx="530" ry="390" fill="url(#glow)"/>
+    <rect x="400" width="720" height="350" fill="url(#dots)"/>
+    <path d="M-10 340 C300 220 460 500 773 237 S1030 120 1160 35 M-10 360 C300 240 460 520 773 257 S1030 140 1160 55 M-10 380 C300 260 460 540 773 277 S1030 160 1160 75" stroke="#6586ec" opacity=".23" fill="none" stroke-width="1.5"/>
+    <rect x="50" y="49" width="56" height="56" rx="16" fill="url(#blue)"/>
+    <path fill="white" d="M69 64 H96 L72 86 H87 L92 81 L89 91 H60 L84 69 H71 L65 74 Z"/>
+    <text x="123" y="88" font-size="30" font-weight="700" fill="white">自在极意 AI 拼音</text>
+    <text x="48" y="180" font-size="43" font-weight="700" fill="white">长句连着打</text>
+    <text x="48" y="237" font-size="43" font-weight="700" fill="#98dfff">让上文帮你选字</text>
+    <circle cx="58" cy="292" r="6" fill="#5ee5be"/>
+    <text x="76" y="299" fill="#c5dbff" font-size="20">本地推理　·　VML_PY v2 20M</text>
+    <g transform="translate(461 33)">
+      <rect width="619" height="284" rx="21" fill="#091837" stroke="#658fff" stroke-opacity=".7"/>
+      <text x="32" y="58" fill="#f1f6ff" font-size="30">我们到达这颗星球，靠的<tspan fill="#69e2ff">▏</tspan></text>
+      <text x="33" y="104" font-family="Consolas,monospace" font-size="27" fill="#9cc7ff">shiwomenkongjiantiaoyueyinq</text>
+      <path d="M32 127H587" stroke="#304876"/>
+      <rect x="28" y="147" width="563" height="58" rx="12" fill="#20469b"/>
+      <rect x="43" y="159" width="52" height="34" rx="8" fill="#f0f7ff"/>
+      <text x="69" y="184" font-size="22" text-anchor="middle" font-weight="700" fill="#1747ac">AI</text>
+      <text x="117" y="187" font-size="31" font-weight="700" fill="white"><tspan fill="#85ffe1">是</tspan>我们空间跳跃<tspan fill="#85ffe1">引擎</tspan></text>
+      <rect x="43" y="222" width="52" height="34" rx="8" fill="#334766"/>
+      <text x="69" y="247" font-size="22" text-anchor="middle" font-weight="700" fill="#e7efff">PY</text>
+      <text x="117" y="250" font-size="31" fill="#bfcee9">使我们空间跳跃引起</text>
+    </g>
+  </g>
+</svg>

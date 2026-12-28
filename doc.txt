@@ -1,0 +1,21 @@
+                 ZiZAI AI 拼音
+                       │
+                统一模型调度层
+                       │
+       ┌───────────────┼───────────────┐
+       │               │               │
+     CUDA          OpenVINO        DirectML
+       │               │               │
+  NVIDIA RTX      Intel GPU        AMD Vega
+  Tensor Core     Intel NPU        AMD RDNA 2
+                                   AMD RDNA 3
+                                   AMD RDNA 4
+                                   
+                                   
+不联网API模型推理，完全本地化。提高输入文字的私密性和安全性
+
+全球首个混合构架AI中文输入打字推理构架，AI时代大量输入提示词，对于喜欢拼音打字全球首个区块链应用项目
+
+全球首个
+
+BUG notepad4
