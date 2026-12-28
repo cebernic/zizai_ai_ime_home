@@ -22,7 +22,7 @@
 | GeForce RTX 30 / 40 系列 | **已验证** |
 | GeForce RTX 50 系列、专业 RTX | **已验证** |
 | GTX 10 系列及计算能力低于 7.5 的设备 | 可能不支持，具体请实测 |
-| 其他达到 7.5 的非 RTX 显卡 | **不支持** |
+| 其他达到 7.5 的非 RTX 显卡 | **不支持**，如GTX970 |
 
 可在 [NVIDIA 计算能力表](https://developer.nvidia.com/cuda/gpus) 按型号查询。若未识别显卡，先安装或更新 [NVIDIA 显卡驱动](https://www.nvidia.com/en-us/drivers/)。
 
