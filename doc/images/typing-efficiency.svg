@@ -1,97 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="516" viewBox="0 0 1120 516" role="img" aria-labelledby="title desc">
-  <title id="title">长文输入效率估算 · 每千字约省 69 秒</title>
-  <desc id="desc">左图为程序内的同题回放。150 条拼音样本中，基础词库 PY 首选命中 58 条，AI 首选命中 124 条。右图按相同样本构成估算，输入 500、1000、1500、2000 字分别节省约 35、69、104、138 秒。未与第三方输入法实测对比。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="810" viewBox="0 0 1180 810" role="img" aria-labelledby="title desc">
+  <title id="title">长拼选词 · 内置 PY 与 VML_PY v2 20M 首选命中率</title>
+  <desc id="desc">150 条拼音回放按字母数分组。1 至 9 个字母，普通拼音和 AI 首选命中率分别为 33.3% 和 84.8%。10 至 19 个字母为 45.7% 和 81.9%。20 至 32 个字母为 17.4% 和 82.6%，AI 的 23 条答案都在前三项。</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2=".45">
-      <stop stop-color="#0b1836"/><stop offset="1" stop-color="#102d65"/>
-    </linearGradient>
-    <linearGradient id="blue" x1="0" y1="0" x2=".22" y2="1">
-      <stop stop-color="#679dff"/><stop offset="1" stop-color="#2d5ceb"/>
-    </linearGradient>
-    <linearGradient id="slate" x2=".3" y2="1">
-      <stop stop-color="#9fb6d8"/><stop offset="1" stop-color="#5b77a6"/>
-    </linearGradient>
-    <linearGradient id="area" x2="0" y2="1">
-      <stop stop-color="#51f1cf" stop-opacity=".32"/><stop offset="1" stop-color="#51f1cf" stop-opacity=".015"/>
-    </linearGradient>
-    <pattern id="dust" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#7aaaff" opacity=".18"/></pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081830"/><stop offset="1" stop-color="#142f64"/></linearGradient>
+    <linearGradient id="py" x1="0" y1="0" x2="0.4" y2="1"><stop stop-color="#8eb6ff"/><stop offset="1" stop-color="#416be0"/></linearGradient>
+    <linearGradient id="ai" x1="0" y1="0" x2="0.5" y2="1"><stop stop-color="#63f4d2"/><stop offset="1" stop-color="#0aa7b6"/></linearGradient>
+    <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#93baff" opacity=".17"/></pattern>
     <style>
-      text{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#f6faff;font-variant-numeric:tabular-nums}
-      .heading{font-size:24px;font-weight:700}
-      .axis{font-size:18px;fill:#c1d1f0}
-      .tag{font-size:17px;font-weight:700}
-      .value{font-size:28px;font-weight:700}
-      .label{font-size:20px;font-weight:600}
-      .mint{fill:#6ff5d9}
-      .grid{stroke:#96b9fa;stroke-opacity:.22;stroke-width:1.3;stroke-dasharray:4 6}
+      text{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+      .line{stroke:#a3c7ff;stroke-opacity:.23;fill:none}
+      .muted{font-size:20px;fill:#c0d5f6}
+      .percent{font-size:24px;font-weight:700;paint-order:stroke;stroke:#11264a;stroke-width:5px;stroke-linejoin:round}
     </style>
   </defs>
-  <rect width="1120" height="516" rx="24" fill="url(#bg)"/>
-  <rect x="599" y="4" width="510" height="85" rx="20" fill="url(#dust)"/>
-  <text x="42" y="61" font-size="35" font-weight="700">写完 1,000 字，预计省下 <tspan class="mint">69 秒</tspan></text>
-  <text x="1076" y="58" text-anchor="end" font-size="23" font-weight="600">预计输入速度 <tspan class="mint" font-size="32">+6.5%</tspan></text>
-  <path d="M42 91H1078 M42 452H1078 M497 119V425" fill="none" stroke="#97bdff" stroke-opacity=".24" stroke-width="1.5"/>
-  <g>
-    <rect x="42" y="117" width="64" height="32" rx="8" fill="#244982"/>
-    <text x="74" y="140" class="tag" text-anchor="middle">回放</text>
-    <text x="120" y="141" class="heading">首选命中率</text>
-    <text x="453" y="140" class="axis" text-anchor="end">150 条拼音</text>
-    <g text-anchor="end" class="axis">
-      <text x="94" y="199" class="axis">100%</text>
-      <text x="94" y="294" class="axis">50%</text>
-      <text x="94" y="389" class="axis">0%</text>
-    </g>
-    <path class="grid" d="M107 192H308 M430 192H451 M107 287H138 M262 287H451"/>
-    <path d="M107 382H451" stroke="#809bc9"/>
-    <!-- The front face alone is scaled to 190 px per 100 percentage points. -->
-    <path d="M148 308.53h91V382h-91z" fill="url(#slate)"/>
-    <path d="M148 308.53l14-8h91l-14 8z" fill="#c1d4ec"/>
-    <path d="M239 308.53l14-8V374l-14 8z" fill="#48638d"/>
-    <path d="M317 224.93h91V382h-91z" fill="url(#blue)"/>
-    <path d="M317 224.93l14-8h91l-14 8z" fill="#9dccff"/>
-    <path d="M408 224.93l14-8V374l-14 8z" fill="#183eb8"/>
-    <g text-anchor="middle">
-      <text x="200" y="287" class="value">38.7%</text>
-      <text x="369" y="204" class="value">82.7%</text>
-      <text x="193.5" y="353" class="label">58 条</text>
-      <text x="362.5" y="353" class="label">124 条</text>
-      <text x="200" y="419" class="label">普通拼音 PY</text>
-      <text x="369" y="419" class="label">ZiZAI AI</text>
-    </g>
+  <rect width="1180" height="810" rx="27" fill="url(#bg)"/>
+  <rect x="550" width="622" height="125" rx="25" fill="url(#dots)"/>
+  <g fill="#f6faff">
+    <text x="40" y="61" font-size="36" font-weight="700">长拼连打，<tspan fill="#6af4da">AI 首选命中 19 条</tspan>，PY 命中 4 条</text>
+    <text x="42" y="102" font-size="21" fill="#cbdcfa">150 条拼音回放  ·  按输入字母数分组  ·  首选命中率</text>
+    <rect x="784" y="71" width="367" height="47" rx="23" fill="#182f55" stroke="#385a90"/>
+    <rect x="807" y="86" width="17" height="17" rx="4" fill="url(#py)"/><text x="834" y="102" font-size="20">内置 PY</text>
+    <rect x="937" y="86" width="17" height="17" rx="4" fill="url(#ai)"/><text x="964" y="102" font-size="20">VML_PY v2 20M</text>
   </g>
+  <path d="M112 190l39-23h660v320l-39 23H112Z" fill="#18386a" opacity=".41"/>
+  <path d="M112 510h660l39-23H151Z" fill="#284879"/>
+  <path d="M112 510h660v7H112Z" fill="#112549"/>
+  <rect x="555" y="145" width="217" height="456" rx="18" fill="#1fd9bc" fill-opacity=".055" stroke="#3bc6c6" stroke-opacity=".32"/>
   <g>
-    <rect x="538" y="117" width="64" height="32" rx="8" fill="#135362"/>
-    <text x="570" y="140" class="tag mint" text-anchor="middle">估算</text>
-    <text x="616" y="141" class="heading">累计节省时间</text>
-    <text x="1074" y="140" class="axis" text-anchor="end">单位为秒</text>
-    <g text-anchor="end">
-      <text x="572" y="199" class="axis">150</text>
-      <text x="572" y="262" class="axis">100</text>
-      <text x="572" y="326" class="axis">50</text>
-      <text x="572" y="389" class="axis">0</text>
-    </g>
-    <path class="grid" d="M588 192H1073 M588 255.33H1073 M588 318.67H1073"/>
-    <path d="M588 382H1073" stroke="#809bc9"/>
-    <!-- Net seconds saved per character = (124 - 58 - 150 * 0.1) / 738. -->
-    <path d="M588 382L1040 206.93V382Z" fill="url(#area)"/>
-    <path d="M701 338.23V382 M814 294.47V382 M927 250.70V382 M1040 206.93V382" stroke="#6ff5d9" stroke-opacity=".38" stroke-dasharray="4 5"/>
-    <path d="M588 382L1040 206.93" fill="none" stroke="#6ff5d9" stroke-width="5" stroke-linecap="round"/>
-    <circle cx="814" cy="294.47" r="16" fill="#6ff5d9" opacity=".22"/>
-    <g stroke="#6ff5d9" stroke-width="4" fill="#122b57">
-      <circle cx="588" cy="382" r="5"/><circle cx="701" cy="338.23" r="6"/>
-      <circle cx="814" cy="294.47" r="7" fill="#6ff5d9"/><circle cx="927" cy="250.70" r="6"/><circle cx="1040" cy="206.93" r="6"/>
-    </g>
-    <g text-anchor="middle">
-      <text x="701" y="316" class="label mint">35</text>
-      <text x="814" y="271" class="value mint">69</text>
-      <text x="927" y="229" class="label mint">104</text>
-      <text x="1040" y="185" class="label mint">138</text>
-      <text x="588" y="419" class="axis">0</text>
-      <text x="701" y="419" class="axis">500</text>
-      <text x="814" y="419" class="label">1,000</text>
-      <text x="927" y="419" class="axis">1,500</text>
-      <text x="1040" y="419" class="axis">2,000 字</text>
-    </g>
+    <path d="M112 510l39-23H811" class="line"/><text class="muted" x="94" y="517" text-anchor="end">0%</text>
+    <path d="M112 430l39-23H811" class="line"/><text class="muted" x="94" y="437" text-anchor="end">25%</text>
+    <path d="M112 350l39-23H811" class="line"/><text class="muted" x="94" y="357" text-anchor="end">50%</text>
+    <path d="M112 270l39-23H811" class="line"/><text class="muted" x="94" y="277" text-anchor="end">75%</text>
+    <path d="M112 190l39-23H811" class="line"/><text class="muted" x="94" y="197" text-anchor="end">100%</text>
+    <path d="M112 510l39-23" class="line"/>
+    <path d="M167 510l39-23" class="line"/>
+    <path d="M222 510l39-23" class="line"/>
+    <path d="M277 510l39-23" class="line"/>
+    <path d="M332 510l39-23" class="line"/>
+    <path d="M387 510l39-23" class="line"/>
+    <path d="M442 510l39-23" class="line"/>
+    <path d="M497 510l39-23" class="line"/>
+    <path d="M552 510l39-23" class="line"/>
+    <path d="M607 510l39-23" class="line"/>
+    <path d="M662 510l39-23" class="line"/>
+    <path d="M717 510l39-23" class="line"/>
+    <path d="M772 510l39-23" class="line"/>
   </g>
-  <text x="560" y="492" text-anchor="middle" class="axis">按每分钟 60 字、每次改选多用 1 秒、每条 AI 输入额外等待 0.1 秒估算。对照组为内置 PY 词库。</text>
+  <g text-anchor="middle">
+    <g transform="translate(137 510)">
+      <title>1–9 个字母 · PY 首选命中 11 / 33</title>
+      <path d="M0 0h76l36-21H36Z" fill="#040c25" opacity=".5"/>
+      <rect x="0" y="-106.67" width="65" height="106.67" fill="url(#py)"/>
+      <path d="M65 0l20-12v-106.67l-20 12Z" fill="#3354ad"/>
+      <path d="M0 -106.67h65l20-12H20Z" fill="#abcaff"/>
+      <text x="42" y="-132.67" class="percent" fill="#bcd5ff">33.3%</text>
+      <text x="38" y="31" fill="#bcd5ff" font-size="21" font-weight="600">11 / 33</text>
+    </g>
+    <g transform="translate(231 510)">
+      <title>1–9 个字母 · 20M 首选命中 28 / 33</title>
+      <path d="M0 0h76l36-21H36Z" fill="#040c25" opacity=".5"/>
+      <rect x="0" y="-271.52" width="65" height="271.52" fill="url(#ai)"/>
+      <path d="M65 0l20-12v-271.52l-20 12Z" fill="#08798b"/>
+      <path d="M0 -271.52h65l20-12H20Z" fill="#a2ffef"/>
+      <text x="42" y="-297.52" class="percent" fill="#67f4dc">84.8%</text>
+      <text x="38" y="31" fill="#67f4dc" font-size="21" font-weight="600">28 / 33</text>
+    </g>
+    <text x="224" y="580" font-size="23" font-weight="600" fill="#eff6ff">1–9 个字母</text>
+    <g transform="translate(357 510)">
+      <title>10–19 个字母 · PY 首选命中 43 / 94</title>
+      <path d="M0 0h76l36-21H36Z" fill="#040c25" opacity=".5"/>
+      <rect x="0" y="-146.38" width="65" height="146.38" fill="url(#py)"/>
+      <path d="M65 0l20-12v-146.38l-20 12Z" fill="#3354ad"/>
+      <path d="M0 -146.38h65l20-12H20Z" fill="#abcaff"/>
+      <text x="42" y="-172.38" class="percent" fill="#bcd5ff">45.7%</text>
+      <text x="38" y="31" fill="#bcd5ff" font-size="21" font-weight="600">43 / 94</text>
+    </g>
+    <g transform="translate(451 510)">
+      <title>10–19 个字母 · 20M 首选命中 77 / 94</title>
+      <path d="M0 0h76l36-21H36Z" fill="#040c25" opacity=".5"/>
+      <rect x="0" y="-262.13" width="65" height="262.13" fill="url(#ai)"/>
+      <path d="M65 0l20-12v-262.13l-20 12Z" fill="#08798b"/>
+      <path d="M0 -262.13h65l20-12H20Z" fill="#a2ffef"/>
+      <text x="42" y="-288.13" class="percent" fill="#67f4dc">81.9%</text>
+      <text x="38" y="31" fill="#67f4dc" font-size="21" font-weight="600">77 / 94</text>
+    </g>
+    <text x="444" y="580" font-size="23" font-weight="600" fill="#eff6ff">10–19 个字母</text>
+    <g transform="translate(577 510)">
+      <title>20–32 个字母 · PY 首选命中 4 / 23</title>
+      <path d="M0 0h76l36-21H36Z" fill="#040c25" opacity=".5"/>
+      <rect x="0" y="-55.65" width="65" height="55.65" fill="url(#py)"/>
+      <path d="M65 0l20-12v-55.65l-20 12Z" fill="#3354ad"/>
+      <path d="M0 -55.65h65l20-12H20Z" fill="#abcaff"/>
+      <text x="42" y="-81.65" class="percent" fill="#bcd5ff">17.4%</text>
+      <text x="38" y="31" fill="#bcd5ff" font-size="21" font-weight="600">4 / 23</text>
+    </g>
+    <g transform="translate(671 510)">
+      <title>20–32 个字母 · 20M 首选命中 19 / 23</title>
+      <path d="M0 0h76l36-21H36Z" fill="#040c25" opacity=".5"/>
+      <rect x="0" y="-264.35" width="65" height="264.35" fill="url(#ai)"/>
+      <path d="M65 0l20-12v-264.35l-20 12Z" fill="#08798b"/>
+      <path d="M0 -264.35h65l20-12H20Z" fill="#a2ffef"/>
+      <text x="42" y="-290.35" class="percent" fill="#67f4dc">82.6%</text>
+      <text x="38" y="31" fill="#67f4dc" font-size="21" font-weight="600">19 / 23</text>
+    </g>
+    <text x="664" y="580" font-size="23" font-weight="600" fill="#79f4df">20–32 个字母</text>
+  </g>
+  <g transform="translate(836 146)" fill="#f1f7ff" text-anchor="middle">
+    <rect width="310" height="454" rx="20" fill="#0c1e40" stroke="#345582"/>
+    <text x="155" y="50" font-size="26" font-weight="700">聚焦 23 条长拼</text>
+    <text x="155" y="85" class="muted">20–32 个字母 · 共 607 键</text>
+    <path d="M23 111H287M23 274H287" stroke="#345582"/>
+    <text x="155" y="151" font-size="21">首选没有命中</text>
+    <text x="155" y="213" font-size="43" font-weight="700"><tspan fill="#a6c4ff">19</tspan><tspan fill="#7c9acb" font-size="32">  →  </tspan><tspan fill="#65f4d6">4</tspan><tspan font-size="21"> 条</tspan></text>
+    <text x="155" y="250" class="muted">首选未命中减少 78.9%</text>
+    <text x="155" y="318" font-size="21">前三项都没命中</text>
+    <text x="155" y="380" font-size="43" font-weight="700"><tspan fill="#a6c4ff">15</tspan><tspan fill="#7c9acb" font-size="32">  →  </tspan><tspan fill="#65f4d6">0</tspan><tspan font-size="21"> 条</tspan></text>
+    <text x="155" y="420" class="muted">AI 前三项覆盖全部 23 条</text>
+  </g>
+  <g transform="translate(35 624)" fill="#eff6ff">
+    <rect width="1111" height="155" rx="19" fill="#081932" stroke="#33547d"/>
+    <text x="25" y="43" font-size="22" font-weight="700">32 个字母</text>
+    <text x="168" y="44" font-size="26" fill="#bad5ff" style="font-family:Consolas,monospace">laidaozhelidaodishishuinadezhuyi</text>
+    <path d="M24 65H1086M551 86v47" stroke="#345582"/>
+    <text x="26" y="120" font-size="25"><tspan fill="#a6c4ff" font-weight="700">PY 首选</tspan><tspan dx="22">来到这里到底是</tspan><tspan fill="#ffbf9a">水那</tspan>的<tspan fill="#ffbf9a">注意</tspan></text>
+    <text x="580" y="120" font-size="25"><tspan fill="#65f4d6" font-weight="700">AI 首选</tspan><tspan dx="22">来到这里到底是</tspan><tspan fill="#65f4d6">谁拿</tspan>的<tspan fill="#65f4d6">主意</tspan></text>
+  </g>
 </svg>
