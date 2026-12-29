@@ -1,0 +1,44 @@
+=== RUN   TestNativeKeys
+=== RUN   TestNativeKeys/NPU
+=== RUN   TestNativeKeys/CUDA.0
+=== RUN   TestNativeKeys/GPU.0
+--- PASS: TestNativeKeys (5.85s)
+    --- PASS: TestNativeKeys/NPU (2.29s)
+    --- PASS: TestNativeKeys/CUDA.0 (0.62s)
+    --- PASS: TestNativeKeys/GPU.0 (2.59s)
+=== RUN   TestNativeBudget
+=== RUN   TestNativeBudget/20m
+    native_test.go:372: generation NPU 32 used=32 prompt=29 keys=3 steps=3
+    native_test.go:392: NPU 32 used=32 L/R=26/10, short right=30/2, short left=1/38
+    native_test.go:372: generation NPU 64 used=64 prompt=61 keys=3 steps=3
+    native_test.go:392: NPU 64 used=64 L/R=64/28, short right=82/2, short left=1/102
+    native_test.go:372: generation NPU 128 used=128 prompt=125 keys=3 steps=3
+    native_test.go:392: NPU 128 used=128 L/R=138/68, short right=190/2, short left=1/230
+    native_test.go:372: generation CUDA.0 32 used=32 prompt=29 keys=3 steps=3
+    native_test.go:392: CUDA.0 32 used=32 L/R=26/10, short right=30/2, short left=1/38
+    native_test.go:372: generation CUDA.0 64 used=64 prompt=61 keys=3 steps=3
+    native_test.go:392: CUDA.0 64 used=64 L/R=64/28, short right=82/2, short left=1/102
+    native_test.go:372: generation CUDA.0 128 used=128 prompt=125 keys=3 steps=3
+    native_test.go:392: CUDA.0 128 used=128 L/R=138/68, short right=190/2, short left=1/230
+    native_test.go:372: generation GPU.0 32 used=32 prompt=29 keys=3 steps=3
+    native_test.go:392: GPU.0 32 used=32 L/R=26/10, short right=30/2, short left=1/38
+    native_test.go:372: generation GPU.0 64 used=64 prompt=61 keys=3 steps=3
+    native_test.go:392: GPU.0 64 used=64 L/R=64/28, short right=82/2, short left=1/102
+    native_test.go:372: generation GPU.0 128 used=128 prompt=125 keys=3 steps=3
+    native_test.go:392: GPU.0 128 used=128 L/R=138/68, short right=190/2, short left=1/230
+=== RUN   TestNativeBudget/200m
+    native_test.go:372: generation CUDA.0 128 used=128 prompt=125 keys=3 steps=3
+    native_test.go:392: CUDA.0 128 used=128 L/R=138/68, short right=190/2, short left=1/230
+=== RUN   TestNativeBudget/800m
+    native_test.go:372: generation CUDA.0 128 used=128 prompt=125 keys=3 steps=3
+    native_test.go:392: CUDA.0 128 used=128 L/R=138/68, short right=190/2, short left=1/230
+    native_test.go:372: generation CUDA.0 256 used=256 prompt=253 keys=3 steps=3
+    native_test.go:392: CUDA.0 256 used=256 L/R=288/144, short right=402/2, short left=1/486
+    native_test.go:372: generation CUDA.0 512 used=512 prompt=509 keys=3 steps=3
+    native_test.go:392: CUDA.0 512 used=512 L/R=586/298, short right=830/2, short left=1/998
+--- PASS: TestNativeBudget (21.48s)
+    --- PASS: TestNativeBudget/20m (16.52s)
+    --- PASS: TestNativeBudget/200m (1.29s)
+    --- PASS: TestNativeBudget/800m (3.67s)
+PASS
+ok  	zizai/cmd/core	27.362s

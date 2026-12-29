@@ -1,0 +1,15 @@
+=== RUN   TestGuardReplay
+CUDA.0 20m 63 tayinggaishiyigekongpinang 他应该是一个空平安 -> 他应该是一个空皮囊 他应该是一个空皮囊
+CUDA.0 20m 150 zhuanshumoxing 战术模型 -> 专属模型 专属模型
+CUDA.0 20m 230 zhuanshu 战术 -> 专属 战术
+CUDA.0 20m 231 zhuanshumoxing 战术模型 -> 专属模型 战术模型
+done CUDA.0 20m 250
+CUDA.0 200m 150 zhuanshumoxing 战术模型 -> 专属模型 专属模型
+CUDA.0 200m 231 zhuanshumoxing 战术模型 -> 专属模型 战术模型
+CUDA.0 200m 232 zhanshu 专属 -> 战术 专属
+done CUDA.0 200m 250
+CUDA.0 800m 231 zhuanshumoxing 战术模型 -> 专属模型 战术模型
+done CUDA.0 800m 250
+--- PASS: TestGuardReplay (41.85s)
+PASS
+ok  	zizai/cmd/core	41.887s

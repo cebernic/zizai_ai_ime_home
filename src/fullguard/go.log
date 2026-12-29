@@ -1,0 +1,13 @@
+ok  	zizai/checker	2.857s
+?   	zizai/checker/internal/bundle	[no test files]
+ok  	zizai/checker/internal/imehost	0.143s
+?   	zizai/checker/pack	[no test files]
+ok  	zizai/checker/uninstall	7.729s
+ok  	zizai/cmd/core	3.306s
+ok  	zizai/cmd/kit	0.071s
+?   	zizai/cmd/tipdict	[no test files]
+ok  	zizai/cmd/zizai	0.057s
+ok  	zizai/internal/engine	0.538s
+ok  	zizai/internal/inputprefs	0.044s
+ok  	zizai/internal/modeldata	0.040s
+ok  	zizai/internal/transport	0.038s

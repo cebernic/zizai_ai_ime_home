@@ -1,0 +1,12 @@
+intel.cpp
+  正在创建库 .local\native-cpp\zizai_intel.lib 和对象 .local\native-cpp\zizai_intel.exp
+worker.cpp
+probe.cpp
+ZiZAI Core OK
+ZiZAI Settings Build:202612292227
+ZiZAI DevLab OK
+ime.cpp
+  正在创建库 dist\ZiZAIIME.lib 和对象 dist\ZiZAIIME.exp
+ZiZAI IME x64 OK
+All targets built
+assets/install.zip

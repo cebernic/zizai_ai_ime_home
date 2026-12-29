@@ -1,0 +1,9 @@
+=== RUN   TestGuardReplay
+GPU.0 20m 63 tayinggaishiyigekongpinang 他应该是一个空平安 -> 他应该是一个空皮囊 他应该是一个空皮囊
+GPU.0 20m 150 zhuanshumoxing 战术模型 -> 专属模型 专属模型
+GPU.0 20m 230 zhuanshu 战术 -> 专属 战术
+GPU.0 20m 231 zhuanshumoxing 战术模型 -> 专属模型 战术模型
+done GPU.0 20m 250
+--- PASS: TestGuardReplay (29.17s)
+PASS
+ok  	zizai/cmd/core	29.204s

@@ -1,0 +1,242 @@
+[
+ {
+  "left": "这项服务只向会员开放，每个人都有自己的",
+  "key": "zhuanshu",
+  "want": "专属",
+  "right": "页面。"
+ },
+ {
+  "left": "这篇文章主要研究古代的",
+  "key": "zhanshu",
+  "want": "战术",
+  "right": "和兵器。"
+ },
+ {
+  "left": "我希望为企业训练一个",
+  "key": "zhuanshumoxing",
+  "want": "专属模型",
+  "right": ""
+ },
+ {
+  "left": "这场比赛需要重新制定",
+  "key": "zhanshu",
+  "want": "战术",
+  "right": ""
+ },
+ {
+  "left": "医生先给受伤的患者做了",
+  "key": "jiancha",
+  "want": "检查",
+  "right": ""
+ },
+ {
+  "left": "我最近经常去公园里",
+  "key": "sanbu",
+  "want": "散步",
+  "right": ""
+ },
+ {
+  "left": "我站在黄河边，看着河水不断",
+  "key": "liudong",
+  "want": "流动",
+  "right": ""
+ },
+ {
+  "left": "这本书在图书馆里可以",
+  "key": "jieyue",
+  "want": "借阅",
+  "right": ""
+ },
+ {
+  "left": "医生建议他明天去医院做",
+  "key": "shoushu",
+  "want": "手术",
+  "right": ""
+ },
+ {
+  "left": "下周我们将参观一个智能",
+  "key": "gongchang",
+  "want": "工厂",
+  "right": ""
+ },
+ {
+  "left": "请从浏览器中打开以下",
+  "key": "wangzhi",
+  "want": "网址",
+  "right": ""
+ },
+ {
+  "left": "这家公司的研发部门位于",
+  "key": "shanghai",
+  "want": "上海",
+  "right": ""
+ },
+ {
+  "left": "这次高考他的数学拿到了",
+  "key": "manfen",
+  "want": "满分",
+  "right": ""
+ },
+ {
+  "left": "这个城市最繁华的商业",
+  "key": "zhongxin",
+  "want": "中心",
+  "right": ""
+ },
+ {
+  "left": "买房之前需要先了解一下",
+  "key": "fangjia",
+  "want": "房价",
+  "right": ""
+ },
+ {
+  "left": "他站在船头看着远处的",
+  "key": "haian",
+  "want": "海岸",
+  "right": ""
+ },
+ {
+  "left": "这篇短文需要再做一次",
+  "key": "jiaodui",
+  "want": "校对",
+  "right": ""
+ },
+ {
+  "left": "这条航线的终点是",
+  "key": "xian",
+  "want": "西安",
+  "right": ""
+ },
+ {
+  "left": "请把这份合同交给我们的",
+  "key": "lvshi",
+  "want": "律师",
+  "right": ""
+ },
+ {
+  "left": "昨晚的演唱会真是太",
+  "key": "jingcai",
+  "want": "精彩",
+  "right": "了。"
+ },
+ {
+  "left": "本轮对手实力很强，教练已经调整了",
+  "key": "zhuanshu",
+  "want": "战术",
+  "right": ""
+ },
+ {
+  "left": "主教练赛前给队员们讲解了新的",
+  "key": "zhuanshumoxing",
+  "want": "战术模型",
+  "right": ""
+ },
+ {
+  "left": "成为会员后就可以享受",
+  "key": "zhanshu",
+  "want": "专属",
+  "right": "优惠。"
+ },
+ {
+  "left": "我想跳过广告直接查看",
+  "key": "zhuanwen",
+  "want": "全文",
+  "right": ""
+ },
+ {
+  "left": "这里有一个单词拼错了，请检查它的",
+  "key": "pingfa",
+  "want": "拼法",
+  "right": ""
+ },
+ {
+  "left": "下个星期我们还要参加足球",
+  "key": "bishai",
+  "want": "比赛",
+  "right": ""
+ },
+ {
+  "left": "这台新电脑采用了最新的",
+  "key": "chuliq",
+  "want": "处理器",
+  "right": ""
+ },
+ {
+  "left": "请在这份文件上签下自己的",
+  "key": "mingz",
+  "want": "名字",
+  "right": ""
+ },
+ {
+  "left": "这里的工作环境非常",
+  "key": "anjiang",
+  "want": "安静",
+  "right": ""
+ },
+ {
+  "left": "烤箱温度调高以后，时间可以适当",
+  "key": "suoduan",
+  "want": "缩短",
+  "right": ""
+ },
+ {
+  "left": "把这些闲置的文件放进",
+  "key": "huishouzhan",
+  "want": "回收站",
+  "right": ""
+ },
+ {
+  "left": "运动员正在进行赛前的",
+  "key": "rehsne",
+  "want": "热身",
+  "right": ""
+ },
+ {
+  "left": "请把下载的安装包保存在",
+  "key": "zhuomian",
+  "want": "桌面",
+  "right": ""
+ },
+ {
+  "left": "现在快到中午了，大家一起去",
+  "key": "chifan",
+  "want": "吃饭",
+  "right": ""
+ },
+ {
+  "left": "这个数据表中的数字主要用于",
+  "key": "tj",
+  "want": "统计",
+  "right": ""
+ },
+ {
+  "left": "请将光标移动到下一行然后按下",
+  "key": "hch",
+  "want": "回车",
+  "right": ""
+ },
+ {
+  "left": "我们已经到达目的地，请各位",
+  "key": "xiache",
+  "want": "下车",
+  "right": ""
+ },
+ {
+  "left": "夜间驾驶一定要注意",
+  "key": "anquan",
+  "want": "安全",
+  "right": ""
+ },
+ {
+  "left": "我们需要从头开始重新设计这套",
+  "key": "jizhi",
+  "want": "机制",
+  "right": ""
+ },
+ {
+  "left": "这个页面上的几处文字可以随时",
+  "key": "xiugai",
+  "want": "修改",
+  "right": ""
+ }
+]

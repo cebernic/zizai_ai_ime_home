@@ -1,0 +1,61 @@
+=== RUN   TestNativeLinkedSpelling
+=== RUN   TestNativeLinkedSpelling/NPU
+    native_test.go:158: 专属模型 ranked 1
+    native_test.go:158: 战术模型 ranked 1
+    native_test.go:158: 机制 ranked 2
+    native_test.go:162: jizhi: [{机智 -20.34876708984375 -2.97064208984375 -10.861328125 false} {机制 -20.729736328125 -1.979736328125 -11.71875 false} {极致 -21.81513671875 -3.32763671875 -11.5546875 false}]
+    native_test.go:158: 机智 ranked 1
+    native_test.go:158: 极致 ranked 1
+    native_test.go:158: 机制 ranked 1
+    native_test.go:158: 公式 ranked 1
+    native_test.go:158: 谁拿的主意 ranked 2
+    native_test.go:162: shuinadezhuyi: [{谁拿的注意 -50.953344726562506 -1.5260009765625 -30.89208984375 false} {谁拿的主意 -52.59440307617188 -1.673309326171875 -31.82568359375 false} {睡哪的注意 -62.3216552734375 -2.8216552734375 -37.1875 false}]
+    native_test.go:158: 这里玩是谁拿的主意 ranked 1
+    native_test.go:158: 短语 ranked 4
+    native_test.go:162: duanyu: [{断语 -16.332275390625 -3.457275390625 -8.046875 false} {断与 -17.970166015625 -3.107666015625 -9.2890625 false} {断预 -23.531494140625 -6.843994140625 -10.4296875 false}]
+    native_test.go:158: 短语可以一气呵成 ranked 1
+=== RUN   TestNativeLinkedSpelling/CUDA.0
+    native_test.go:158: 专属模型 ranked 1
+    native_test.go:158: 战术模型 ranked 1
+    native_test.go:158: 机制 ranked 2
+    native_test.go:162: jizhi: [{机智 -20.455301094055176 -3.014958381652832 -10.900214195251465 false} {机制 -20.81259689331055 -2.0233116149902344 -11.743303298950195 false} {极致 -21.898003578186035 -3.364617347717285 -11.583366394042969 false}]
+    native_test.go:158: 机智 ranked 1
+    native_test.go:158: 极致 ranked 1
+    native_test.go:158: 机制 ranked 1
+    native_test.go:158: 公式 ranked 1
+    native_test.go:158: 谁拿的主意 ranked 2
+    native_test.go:162: shuinadezhuyi: [{谁拿的注意 -51.160527610778814 -1.5708837509155273 -30.99352741241455 false} {谁拿的主意 -52.79827747344971 -1.7107210159301758 -31.929722785949707 false} {睡哪的注意 -62.49689865112305 -2.8633041381835938 -37.27099657058716 false}]
+    native_test.go:158: 这里玩是谁拿的主意 ranked 1
+    native_test.go:158: 短语 ranked 4
+    native_test.go:162: duanyu: [{断语 -16.404362297058107 -3.4958906173706055 -8.067794799804688 false} {断与 -18.03721466064453 -3.139007568359375 -9.311379432678223 false} {断预 -23.61883087158203 -6.882511138916016 -10.46019983291626 false}]
+    native_test.go:158: 短语可以一气呵成 ranked 1
+=== RUN   TestNativeLinkedSpelling/GPU.0
+    native_test.go:158: 专属模型 ranked 1
+    native_test.go:158: 战术模型 ranked 1
+    native_test.go:158: 机制 ranked 2
+    native_test.go:162: jizhi: [{机智 -20.472190883755683 -3.0251758843660355 -10.90438437461853 false} {机制 -20.81076781153679 -2.0344280898571014 -11.735212326049805 false} {极致 -21.885084450244904 -3.371244728565216 -11.571149826049805 false}]
+    native_test.go:158: 机智 ranked 1
+    native_test.go:158: 极致 ranked 1
+    native_test.go:158: 机制 ranked 1
+    native_test.go:158: 公式 ranked 1
+    native_test.go:158: 谁拿的主意 ranked 2
+    native_test.go:162: shuinadezhuyi: [{谁拿的注意 -51.173612678796054 -1.5612192042171955 -31.007745921611786 false} {谁拿的主意 -52.81441757567227 -1.6919769514352083 -31.951525390148163 false} {睡哪的注意 -62.530607452988626 -2.853424683213234 -37.29823923110962 false}]
+    native_test.go:158: 这里玩是谁拿的主意 ranked 1
+    native_test.go:158: 短语 ranked 4
+    native_test.go:162: duanyu: [{断语 -16.38253073692322 -3.485687017440796 -8.060527324676514 false} {断与 -17.996402585506438 -3.1245588660240173 -9.294902324676514 false} {断预 -23.627810966968536 -6.8934672474861145 -10.458964824676514 false}]
+    native_test.go:158: 短语可以一气呵成 ranked 1
+--- FAIL: TestNativeLinkedSpelling (6.25s)
+    --- FAIL: TestNativeLinkedSpelling/NPU (2.16s)
+    --- FAIL: TestNativeLinkedSpelling/CUDA.0 (0.80s)
+    --- FAIL: TestNativeLinkedSpelling/GPU.0 (2.91s)
+=== RUN   TestNativeRescore
+=== RUN   TestNativeRescore/NPU
+=== RUN   TestNativeRescore/CUDA.0
+=== RUN   TestNativeRescore/GPU.0
+--- PASS: TestNativeRescore (3.74s)
+    --- PASS: TestNativeRescore/NPU (0.92s)
+    --- PASS: TestNativeRescore/CUDA.0 (0.51s)
+    --- PASS: TestNativeRescore/GPU.0 (1.93s)
+FAIL
+FAIL	zizai/cmd/core	10.021s
+FAIL

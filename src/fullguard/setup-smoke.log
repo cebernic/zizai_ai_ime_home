@@ -1,0 +1,167 @@
+=== RUN   TestHardwareAndGate
+--- PASS: TestHardwareAndGate (0.00s)
+=== RUN   TestRadeonDiagnosticDoesNotBlockRealModel
+--- PASS: TestRadeonDiagnosticDoesNotBlockRealModel (0.00s)
+=== RUN   TestDirectMLWithoutZIP
+=== RUN   TestDirectMLWithoutZIP/installed
+    checker_windows_test.go:179: verified C:\Program Files\ZiZAI AI Pinyin\runtime\directml\DirectML.dll DirectML.dll    C:\Users\siber\AppData\Local\Temp\TestDirectMLWithoutZIP2626695668\002\runtime\directml\DirectML.dll
+=== RUN   TestDirectMLWithoutZIP/legacy-system-copy
+    checker_windows_test.go:179: verified C:\Users\siber\AppData\Local\Temp\TestDirectMLWithoutZIP2626695668\003\DirectML.dll DirectML.dll    C:\WINDOWS\SYSTEM32\DirectML.dll
+=== RUN   TestDirectMLWithoutZIP/Windows
+    checker_windows_test.go:179: verified C:\WINDOWS\SYSTEM32\DirectML.dll DirectML.dll    C:\WINDOWS\SYSTEM32\DirectML.dll
+--- PASS: TestDirectMLWithoutZIP (0.67s)
+    --- PASS: TestDirectMLWithoutZIP/installed (0.26s)
+    --- PASS: TestDirectMLWithoutZIP/legacy-system-copy (0.17s)
+    --- PASS: TestDirectMLWithoutZIP/Windows (0.12s)
+=== RUN   TestLatencyAndGrades
+--- PASS: TestLatencyAndGrades (0.00s)
+=== RUN   TestUnavailableHardwareMutedOnlyDuringTesting
+--- PASS: TestUnavailableHardwareMutedOnlyDuringTesting (0.00s)
+=== RUN   TestEmbeddedModelRequired
+--- PASS: TestEmbeddedModelRequired (0.00s)
+=== RUN   TestEmbeddedModelIsolation
+--- PASS: TestEmbeddedModelIsolation (1.90s)
+=== RUN   TestStandaloneFiles
+    checker_windows_test.go:391: {"Devices":[{"Name":"NVIDIA GeForce RTX 4080 SUPER","Kind":"dGPU","Backend":"CUDA","PCI":"10de:2702:41421458","Driver":"32.0.16.1714","LUID":"106289","Capability":89,"Key":"CUDA.0","Issue":"","Source":"C:\\Program Files\\ZiZAI AI Pinyin\\runtime\\cuda\\cublas64_12.dll","ProbeDetails":"","ProbeWarning":"","Needs":null,"Result":{"LoadMS":450.255,"Four":{"P50":1.2291500000000002,"P95":1.3017},"Twelve":{"P50":2.5075000000000003,"P95":3.7363},"Grade":"S","Cache":true,"Error":""}},{"Name":"Intel(R) Graphics","Kind":"iGPU","Backend":"OpenVINO","PCI":"8086:7d67:d0001458","Driver":"32.0.101.9150","LUID":"111880","Capability":0,"Key":"GPU.0","Issue":"","Source":"C:\\Program Files\\ZiZAI AI Pinyin\\runtime\\openvino\\openvino.dll","ProbeDetails":"","ProbeWarning":"","Needs":null,"Result":{"LoadMS":1560.843,"Four":{"P50":5.0526,"P95":5.4383},"Twelve":{"P50":15.1463,"P95":16.7436},"Grade":"A","Cache":true,"Error":""}},{"Name":"Intel(R) AI Boost","Kind":"NPU","Backend":"OpenVINO","PCI":"8086:ad1d:72701458","Driver":"32.0.100.3053","LUID":"113123","Capability":0,"Key":"NPU","Issue":"","Source":"C:\\Program Files\\ZiZAI AI Pinyin\\runtime\\openvino\\openvino.dll","ProbeDetails":"","ProbeWarning":"","Needs":null,"Result":{"LoadMS":497.473,"Four":{"P50":5.4787,"P95":7.8607},"Twelve":{"P50":12.8126,"P95":13.374},"Grade":"A","Cache":true,"Error":""}}],"Problem":"","Rechecked":false,"Packages":{"OpenVINO":true,"DirectML":false,"Cublas":true},"Updates":{"OpenVINO":false,"DirectML":false,"Cublas":false},"Versions":{"nv_cublas.zip":"6.14.11.1284","openvino.zip":"2026.5.1.23908"}}
+        
+--- PASS: TestStandaloneFiles (8.12s)
+=== RUN   TestExternalCUDA
+    checker_windows_test.go:411: set ZIZAI_CHECKER_CUBLAS to the official NVIDIA ZIP
+--- SKIP: TestExternalCUDA (0.00s)
+=== RUN   TestNamedDependencyExtraction
+--- PASS: TestNamedDependencyExtraction (0.01s)
+=== RUN   TestRuntimeOnlyForPresentHardwareAndDigestDrift
+--- PASS: TestRuntimeOnlyForPresentHardwareAndDigestDrift (0.06s)
+=== RUN   TestStandaloneDependencyReplacement
+    installer_windows_test.go:106: build Setup and supply vendor ZIPs in out
+--- SKIP: TestStandaloneDependencyReplacement (0.00s)
+=== RUN   TestCommitCloseExclusion
+--- PASS: TestCommitCloseExclusion (0.00s)
+=== RUN   TestRepairMissingRegistrationAndNoDowngrade
+--- PASS: TestRepairMissingRegistrationAndNoDowngrade (0.00s)
+=== RUN   TestNoEmbeddedVendorDLLs
+--- PASS: TestNoEmbeddedVendorDLLs (0.02s)
+=== RUN   TestMissingDependencyArchive
+--- PASS: TestMissingDependencyArchive (0.01s)
+=== RUN   TestMissingPackagesByBackend
+--- PASS: TestMissingPackagesByBackend (0.00s)
+=== RUN   TestBrokenLocalDependencyDoesNotFallBack
+--- PASS: TestBrokenLocalDependencyDoesNotFallBack (0.00s)
+=== RUN   TestDependencyDownloadWithoutHash
+--- PASS: TestDependencyDownloadWithoutHash (0.01s)
+=== RUN   TestDependencyHashDriftOnlyForExistingTarget
+--- PASS: TestDependencyHashDriftOnlyForExistingTarget (0.03s)
+=== RUN   TestCoreVersionDirectionAndInstallGate
+--- PASS: TestCoreVersionDirectionAndInstallGate (0.00s)
+=== RUN   TestDLLBuildStampExport
+--- PASS: TestDLLBuildStampExport (0.00s)
+=== RUN   TestEmbeddedDLLBuildStamp
+--- PASS: TestEmbeddedDLLBuildStamp (0.11s)
+=== RUN   TestCoreVersionUsesInstalledDLLAndDirectoryState
+--- PASS: TestCoreVersionUsesInstalledDLLAndDirectoryState (0.02s)
+=== RUN   TestInstalledVersionUsesRegisteredHashedDLL
+--- PASS: TestInstalledVersionUsesRegisteredHashedDLL (0.00s)
+=== RUN   TestDependencyResolutionPrefersInstalledRuntimeThenLoader
+--- PASS: TestDependencyResolutionPrefersInstalledRuntimeThenLoader (0.01s)
+=== RUN   TestDependencyInstallDecisionForMatchingAndPartialRuntimes
+--- PASS: TestDependencyInstallDecisionForMatchingAndPartialRuntimes (0.00s)
+=== RUN   TestAutoDevicePreferencesSortByMeasuredLatency
+--- PASS: TestAutoDevicePreferencesSortByMeasuredLatency (0.00s)
+=== RUN   TestWindowsLoaderResolvesSystemDependency
+--- PASS: TestWindowsLoaderResolvesSystemDependency (0.00s)
+=== RUN   TestWindowsLoaderResolvesAllDependencies
+    installer_windows_test.go:642: set ZIZAI_TEST_LOADER=1 with the dependency directories on PATH
+--- SKIP: TestWindowsLoaderResolvesAllDependencies (0.00s)
+=== RUN   TestRunToLogHelper
+    installer_windows_test.go:671: helper process
+--- SKIP: TestRunToLogHelper (0.00s)
+=== RUN   TestRunToLogDoesNotWaitForInheritedOutputHandle
+--- PASS: TestRunToLogDoesNotWaitForInheritedOutputHandle (0.05s)
+=== RUN   TestInstallStagingSmoke
+=== RUN   TestInstallStagingSmoke/reuse-installed-all
+=== RUN   TestInstallStagingSmoke/reuse-installed-cuda
+=== RUN   TestInstallStagingSmoke/reuse-installed-directml
+=== RUN   TestInstallStagingSmoke/local-zips-all
+--- PASS: TestInstallStagingSmoke (6.87s)
+    --- PASS: TestInstallStagingSmoke/reuse-installed-all (1.23s)
+    --- PASS: TestInstallStagingSmoke/reuse-installed-cuda (2.00s)
+    --- PASS: TestInstallStagingSmoke/reuse-installed-directml (1.00s)
+    --- PASS: TestInstallStagingSmoke/local-zips-all (2.63s)
+=== RUN   TestInstallStagingForcesMismatchedLocalDependency
+--- PASS: TestInstallStagingForcesMismatchedLocalDependency (0.99s)
+=== RUN   TestSetupTextLayout
+--- PASS: TestSetupTextLayout (0.03s)
+=== RUN   TestSetupOverflowReader
+--- PASS: TestSetupOverflowReader (0.03s)
+=== RUN   TestSetupLongMessage
+--- PASS: TestSetupLongMessage (0.04s)
+PASS
+ok  	zizai/checker	19.034s
+?   	zizai/checker/internal/bundle	[no test files]
+=== RUN   TestUpgradeCleanupRules
+--- PASS: TestUpgradeCleanupRules (0.00s)
+=== RUN   TestCloseInputMethodHostsStopsCoreBeforeClosingHosts
+--- PASS: TestCloseInputMethodHostsStopsCoreBeforeClosingHosts (0.10s)
+=== RUN   TestShellRestoreIsRequestedOnlyAfterExplorerWasClosed
+--- PASS: TestShellRestoreIsRequestedOnlyAfterExplorerWasClosed (0.00s)
+PASS
+ok  	zizai/checker/internal/imehost	0.127s
+?   	zizai/checker/pack	[no test files]
+=== RUN   TestUnregisterFailureStopsCleanup
+--- PASS: TestUnregisterFailureStopsCleanup (0.00s)
+=== RUN   TestBoundaries
+--- PASS: TestBoundaries (0.01s)
+=== RUN   TestLinkRejected
+--- PASS: TestLinkRejected (0.20s)
+=== RUN   TestConfirmedRemoval
+    main_windows_test.go:106: Unexpected remaining file C:\Users\siber\AppData\Local\Temp\TestConfirmedRemoval1753562921\001\ZiZAI AI Pinyin\new-file
+        At line:21 char:13
+        +             throw "Unexpected remaining file $file"
+        +             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+            + CategoryInfo          : OperationStopped: (Unexpected rema...Pinyin\new-file:String) [], RuntimeException
+            + FullyQualifiedErrorId : Unexpected remaining file C:\Users\siber\AppData\Local\Temp\TestConfirmedRemoval17535629 
+           21\001\ZiZAI AI Pinyin\new-file
+         
+        
+--- PASS: TestConfirmedRemoval (0.40s)
+=== RUN   TestMappedTIP
+=== RUN   TestMappedTIP/parent
+    main_windows_test.go:195: original deletion: remove C:\Users\siber\AppData\Local\Temp\TestMappedTIPparent174397783\001\ZiZAI AI Pinyin\ZiZAIIME.dll: Access is denied.
+=== RUN   TestMappedTIP/late-release
+    main_windows_test.go:195: original deletion: remove C:\Users\siber\AppData\Local\Temp\TestMappedTIPlate-release2231813179\001\ZiZAI AI Pinyin\dist\ZiZAIIME-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.dll: Access is denied.
+=== RUN   TestMappedTIP/persistent
+    main_windows_test.go:195: original deletion: remove C:\Users\siber\AppData\Local\Temp\TestMappedTIPpersistent3986675934\001\ZiZAI AI Pinyin\ZiZAIIME.dll: Access is denied.
+--- PASS: TestMappedTIP (4.38s)
+    --- PASS: TestMappedTIP/parent (0.22s)
+    --- PASS: TestMappedTIP/late-release (0.83s)
+    --- PASS: TestMappedTIP/persistent (3.33s)
+=== RUN   TestExclusiveLockPreservesRetry
+--- PASS: TestExclusiveLockPreservesRetry (2.21s)
+=== RUN   TestRegistrationRecovery
+=== RUN   TestRegistrationRecovery/disabled-value-retained
+=== RUN   TestRegistrationRecovery/stale-enabled-value
+=== RUN   TestRegistrationRecovery/user-only-after-previous-unregister
+=== RUN   TestRegistrationRecovery/missing-dll
+=== RUN   TestRegistrationRecovery/orphan-tip
+=== RUN   TestRegistrationRecovery/broken-com-default
+=== RUN   TestRegistrationRecovery/regsvr32-failure-with-residue
+=== RUN   TestRegistrationRecovery/regsvr32-failure-already-clean
+=== RUN   TestRegistrationRecovery/leftover-tsf-profile
+=== RUN   TestRegistrationRecovery/false-success
+=== RUN   TestRegistrationRecovery/disable-failure
+--- PASS: TestRegistrationRecovery (0.12s)
+    --- PASS: TestRegistrationRecovery/disabled-value-retained (0.01s)
+    --- PASS: TestRegistrationRecovery/stale-enabled-value (0.01s)
+    --- PASS: TestRegistrationRecovery/user-only-after-previous-unregister (0.01s)
+    --- PASS: TestRegistrationRecovery/missing-dll (0.01s)
+    --- PASS: TestRegistrationRecovery/orphan-tip (0.01s)
+    --- PASS: TestRegistrationRecovery/broken-com-default (0.01s)
+    --- PASS: TestRegistrationRecovery/regsvr32-failure-with-residue (0.01s)
+    --- PASS: TestRegistrationRecovery/regsvr32-failure-already-clean (0.01s)
+    --- PASS: TestRegistrationRecovery/leftover-tsf-profile (0.01s)
+    --- PASS: TestRegistrationRecovery/false-success (0.01s)
+    --- PASS: TestRegistrationRecovery/disable-failure (0.01s)
+=== RUN   TestRecoveryRefusesUnownedOrCancelled
+--- PASS: TestRecoveryRefusesUnownedOrCancelled (0.01s)
+PASS
+ok  	zizai/checker/uninstall	7.357s

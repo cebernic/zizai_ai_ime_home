@@ -1,0 +1,9 @@
+Devices map[CUDA.0:NVIDIA GeForce RTX 4080 SUPER · CUDA FP16 / WMMA GPU.0:Intel(R) Graphics (iGPU) · OpenVINO NPU:Intel(R) AI Boost · OpenVINO]
+PASS: native runtime
+Restarting shared ZiZAI runtime...
+Starting core. Error log: C:\Users\siber\AppData\Local\Temp\ZiZAI-warm-0235cbbed43148519ddc04a25b8b8df0.log
+ZiZAI model ready {"device":"Intel(R) AI Boost · OpenVINO","execution":["NPU"],"maxTokens":128,"modelId":"vml_20m/weights.pt","verified":"2807f3203dcdbf3866653b0f1df87d8afb8d35bd5d227be15e431c9ff650b1cc"}
+ZiZAI Core · Ctrl+C 结束
+Installed core {"build":"35681b77698aaf9a","limit":1024,"pid":34896,"protocol":1}
+PASS: installed DLL -> core -> nihao {"actual":{"device":"Intel(R) AI Boost · OpenVINO","execution":["NPU"],"maxTokens":128,"modelId":"vml_20m/weights.pt","verified":"2807f3203dcdbf3866653b0f1df87d8afb8d35bd5d227be15e431c9ff650b1cc"},"build":"35681b77698aaf9a","config":{"Model":"vml_20m/weights.pt","Device":"NPU","Name":"Intel(R) AI Boost · OpenVINO","Tokens":128,"NoCache":false},"pid":34896,"warning":""}
+Shared ZiZAI runtime restarted.
