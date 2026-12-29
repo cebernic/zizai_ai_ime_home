@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="796" viewBox="0 0 1120 796" role="img" aria-labelledby="title desc">
   <title id="title">ZiZAI 本地输入与候选推理流程</title>
-  <desc id="desc">拼音生成 PY 候选，直接保留给用户选择。结合光标附近的文字与纠错候选，共享核心在选定的一台设备上运行模型，将重排结果送回 AI 行。</desc>
+  <desc id="desc">完整拼音同时进入基础词库和模型。模型结合光标前后文，在一台选定的设备上逐步生成符合读音的候选。</desc>
   <defs>
     <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#537cdd"/></marker>
     <marker id="py" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#76859c"/></marker>
@@ -26,10 +26,10 @@
     <rect class="panel" x="42" y="241" width="324" height="123" rx="16"/>
     <text class="title" x="204" y="290">拼音候选</text>
     <text class="sub" x="204" y="328">基础词库 · 可选个人词组</text>
-    <path class="link" d="M366 302H404"/>
+    <path class="link" d="M366 146H385V272H405"/>
     <rect x="405" y="241" width="673" height="123" rx="16" fill="#214fc3"/>
     <text x="741" y="290" class="title white">ZiZAI 共享核心</text>
-    <text x="741" y="328" class="white" font-size="20">补充纠错候选 · 组织上下文 · 选择模型与设备</text>
+    <text x="741" y="328" class="white" font-size="20">完整拼音 · 光标前后文 · 动态分配 Token</text>
     <path class="link" d="M741 364V400"/>
     <rect x="405" y="402" width="673" height="226" rx="18" class="panel"/>
     <text x="741" y="443" font-size="23" font-weight="700">VML_PY v2　·　每次选用一台设备</text>
@@ -48,7 +48,7 @@
       <text x="102" y="43" font-size="23" font-weight="700" style="fill:#98462a">DirectML</text>
       <text x="102" y="78" font-size="19" style="fill:#98462a">AMD Radeon</text>
     </g>
-    <text x="741" y="605" class="sub">共享上文 KV 缓存 · 比较候选接入原句后的得分</text>
+    <text x="741" y="605" class="sub">共享前缀 KV 缓存 · 按读音约束逐步生成候选</text>
     <path d="M204 364V672" fill="none" stroke="#76859c" stroke-width="2.5" marker-end="url(#py)"/>
     <rect x="74" y="488" width="260" height="59" rx="12" fill="#f1f5fc"/>
     <text x="204" y="525" class="sub">保留基础选词顺序</text>
@@ -56,6 +56,6 @@
     <rect x="42" y="674" width="324" height="86" rx="15" fill="#526783"/>
     <text x="204" y="725" class="title white">PY　拼音候选</text>
     <rect x="405" y="674" width="673" height="86" rx="15" fill="#214fc3"/>
-    <text x="741" y="725" class="title white">AI　结合拼写与语境重新排序</text>
+    <text x="741" y="725" class="title white">AI　根据拼写和语境生成候选</text>
   </g>
 </svg>
